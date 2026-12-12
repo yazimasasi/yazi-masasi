@@ -1,0 +1,19 @@
+{
+  "id": "./index.html",
+  "name": "Yazı Masası",
+  "short_name": "Yazı Masası",
+  "description": "Kişisel kurgu yazma, evren kurma, interaktif harita, karakter kartı ve RP uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "tr",
+  "background_color": "#dcebdf",
+  "theme_color": "#3f7d5a",
+  "categories": ["books", "entertainment", "lifestyle"],
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
